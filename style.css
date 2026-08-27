@@ -1,0 +1,470 @@
+/* ================================
+   VIRTUAL STUDY PLANNER
+   CUSTOM DESIGN
+================================ */
+
+
+/* ---------- GENERAL ---------- */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f7f8ff;
+    color: #25233a;
+}
+
+
+/* ---------- NAVBAR ---------- */
+
+.navbar {
+    background: linear-gradient(
+        90deg,
+        hsla(245, 95%, 43%, 0.904),
+        #4834d4
+    ) !important;
+
+    box-shadow: 0 4px 15px rgba(72, 52, 212, 0.25);
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffeaa7 !important;
+    transform: translateY(-2px);
+}
+
+
+/* ---------- HOME ---------- */
+
+#home {
+    background: linear-gradient(
+        135deg,
+        #f7f8ff,
+        #eeeaff
+    );
+}
+
+#home h1 {
+    color: #4834d4 !important;
+    animation: slideFromLeft 1s ease;
+}
+
+#home p {
+    animation: slideFromLeft 1.3s ease;
+}
+
+#home .btn {
+    background: linear-gradient(
+        90deg,
+        #6c5ce7,
+        #4834d4
+    );
+
+    border: none;
+
+    transition: 0.3s ease;
+}
+
+#home .btn:hover {
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow:
+        0 10px 25px rgba(72, 52, 212, 0.3);
+}
+
+
+/* Home Image */
+
+#home img {
+    max-height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 20px !important;
+
+    animation: floatImage 3s ease-in-out infinite;
+
+    transition: 0.4s ease;
+}
+
+#home img:hover {
+    transform: scale(1.03);
+}
+
+
+/* ---------- SECTION HEADINGS ---------- */
+
+section h2 {
+    color: #4834d4;
+}
+
+
+/* ---------- SUBJECT CARDS ---------- */
+
+#subjects {
+    background: #f7f8ff !important;
+}
+
+#subjects .card {
+    border-radius: 18px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    overflow: hidden;
+}
+
+#subjects .card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 15px 30px rgba(72, 52, 212, 0.18) !important;
+}
+
+#subjects .display-4 {
+    transition: 0.3s ease;
+}
+
+#subjects .card:hover .display-4 {
+    transform: scale(1.2) rotate(5deg);
+}
+
+
+/* Subject Buttons */
+
+#subjects .btn-primary {
+    background: #6c5ce7;
+    border-color: #6c5ce7;
+}
+
+#subjects .btn-primary:hover {
+    background: #4834d4;
+}
+
+#subjects .btn-warning:hover,
+#subjects .btn-success:hover,
+#subjects .btn-info:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ---------- SCHEDULE ---------- */
+
+#schedule {
+    background: white;
+}
+
+#schedule .card {
+    border-radius: 18px;
+}
+
+#schedule table {
+    margin-bottom: 0;
+}
+
+#schedule tbody tr {
+    transition: 0.25s ease;
+}
+
+#schedule tbody tr:hover {
+    background-color: #f0edff;
+    transform: scale(1.01);
+}
+
+
+/* ---------- TASK MANAGER ---------- */
+
+#tasks {
+    background: linear-gradient(
+        135deg,
+        #eeeaff,
+        #f7f8ff
+    ) !important;
+}
+
+#tasks .card {
+    border-radius: 18px;
+}
+
+#taskInput {
+    border: 2px solid #ddd8ff;
+}
+
+#taskInput:focus {
+    border-color: #6c5ce7;
+
+    box-shadow:
+        0 0 0 0.2rem rgba(108, 92, 231, 0.15);
+}
+
+#tasks .list-group-item {
+    transition: 0.3s ease;
+}
+
+#tasks .list-group-item:hover {
+    transform: translateX(5px);
+
+    background-color: #f5f3ff;
+}
+
+
+/* ---------- TIMER ---------- */
+
+#timer {
+    background: white;
+}
+
+#timer .card {
+    border-radius: 22px;
+
+    transition: 0.3s ease;
+}
+
+#timer .card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 30px rgba(72, 52, 212, 0.15) !important;
+}
+
+#timerDisplay {
+    color: #4834d4 !important;
+
+    animation: timerGlow 2s ease-in-out infinite;
+}
+
+
+/* Timer Buttons */
+
+#startTimer {
+    background: #00b894;
+    border-color: #00b894;
+}
+
+#pauseTimer {
+    background: #fdcb6e;
+    border-color: #fdcb6e;
+    color: #2d3436;
+}
+
+#resetTimer {
+    background: #e17055;
+    border-color: #e17055;
+}
+
+#startTimer:hover,
+#pauseTimer:hover,
+#resetTimer:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ---------- COMMON BUTTON ANIMATION ---------- */
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ---------- ANIMATIONS ---------- */
+
+
+/* Home text */
+
+@keyframes slideFromLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* Floating image */
+
+@keyframes floatImage {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Timer animation */
+
+@keyframes timerGlow {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.04);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 768px) {
+
+    #home h1 {
+        font-size: 38px;
+    }
+
+    #home {
+        text-align: center;
+    }
+
+    #home img {
+        margin-top: 25px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+}
+/* StudySync Logo */
+.studysync-logo {
+    width: 150px;
+    height: 55px;
+    object-fit: contain;
+}
+.studysync-logo {
+    width: 160px;
+    height: 60px;
+    object-fit: contain;
+}
+/* ================= NAVBAR ================= */
+
+.navbar {
+    background: linear-gradient(
+        90deg,
+        #6c5ce7,
+        #4834d4
+    ) !important;
+
+    min-height: 75px;
+
+    box-shadow: 0 4px 15px rgba(72, 52, 212, 0.25);
+}
+
+.navbar-brand {
+    font-size: 24px;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 12px;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffeaa7 !important;
+    transform: translateY(-2px);
+}
+/* ================= PROGRESS ================= */
+
+#progress {
+    background: #f7f8ff !important;
+}
+
+#progress .card {
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+#progress .card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 12px 25px rgba(72, 52, 212, 0.15) !important;
+}
+
+#progress .progress {
+    border-radius: 20px;
+    background-color: #e8e5ff;
+    overflow: hidden;
+}
+
+#progress .progress-bar {
+    border-radius: 20px;
+
+    animation: progressAnimation 1.5s ease;
+}
+
+@keyframes progressAnimation {
+
+    from {
+        width: 0;
+    }
+
+}
+/* ================= FOOTER ================= */
+
+.footer {
+    background: linear-gradient(90deg, #4834d4, #6c5ce7);
+    color: white;
+    margin-top: 0;
+}
+
+.footer h4 {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.footer p {
+    color: #f1f1ff;
+}
+
+.footer:hover {
+    background: linear-gradient(90deg, #472cf9, #765df0);
+}
+#home .btn {
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-weight: 600;
+}
+.studysync-logo {
+    width: 280px;
+    height: 75px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}

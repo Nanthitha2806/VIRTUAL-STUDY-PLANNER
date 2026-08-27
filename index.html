@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudySync - Smart Study Planner</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+   <nav class="navbar navbar-expand-lg navbar-dark">
+    
+    <div class="container">
+
+        <!-- Website Name -->
+        <a class="navbar-brand d-flex align-items-center" href="#home">
+    <img src="assets/studysync-logo.png"
+         alt="StudySync"
+         class="studysync-logo">
+</a>
+
+        <!-- Mobile Menu Button -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <!-- Navigation Menu -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#subjects">
+                        Subjects
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#schedule">
+                        Schedule
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#tasks">
+                        Tasks
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#timer">
+                        Timer
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#progress">
+                        Progress
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+            <!-- Mobile Menu Button -->
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#subjects">
+                            Subjects
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">
+                            Schedule
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tasks">
+                            Tasks
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#timer">
+                            Timer
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#progress">
+                            Progress
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HOME SECTION ================= -->
+
+    <section id="home" class="py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center min-vh-75">
+
+                <!-- Left Side -->
+                <div class="col-lg-6">
+                
+                <h1 class="display-4 fw-bold text-primary">
+    Smart Planning.
+    <br>
+    Better Learning.
+</h1>
+                    <p class="lead mt-3">
+                        Organize your subjects, create study schedules,
+                        manage your tasks and track your learning progress
+                        with our Virtual Study Planner.
+                    </p>
+
+                    <a href="#subjects"
+                       class="btn btn-primary btn-lg mt-3">
+                        Start Planning 🚀
+                    </a>
+
+                </div>
+
+
+                <!-- Right Side -->
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+
+                    <img
+                        src="C:\Users\welcome\Downloads\virtualstudyplannerbt\hi.jpg"
+                        alt="student study"
+                        class="img-fluid rounded shadow"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= SUBJECTS SECTION ================= -->
+
+    <section id="subjects" class="py-5 bg-light">
+
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-5">
+
+                <h2 class="fw-bold text-primary">
+                    📚 My Subjects
+                </h2>
+
+                <p class="text-muted">
+                    Manage and organize your study subjects
+                </p>
+
+            </div>
+
+
+            <!-- Subject Cards -->
+            <div class="row g-4">
+
+
+                <!-- Python -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 shadow-sm border-0">
+
+                        <div class="card-body text-center">
+
+                            <div class="display-4 mb-3">
+                                🐍
+                            </div>
+
+                            <h5 class="card-title fw-bold">
+                                Python
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                Programming and Data Science
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Study Now
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Java -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 shadow-sm border-0">
+
+                        <div class="card-body text-center">
+
+                            <div class="display-4 mb-3">
+                                ☕
+                            </div>
+
+                            <h5 class="card-title fw-bold">
+                                Java
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                Object Oriented Programming
+                            </p>
+
+                            <button class="btn btn-warning">
+                                Study Now
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DBMS -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 shadow-sm border-0">
+
+                        <div class="card-body text-center">
+
+                            <div class="display-4 mb-3">
+                                🗄️
+                            </div>
+
+                            <h5 class="card-title fw-bold">
+                                DBMS
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                Database Management System
+                            </p>
+
+                            <button class="btn btn-success">
+                                Study Now
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Web Technology -->
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 shadow-sm border-0">
+
+                        <div class="card-body text-center">
+
+                            <div class="display-4 mb-3">
+                                🌐
+                            </div>
+
+                            <h5 class="card-title fw-bold">
+                                Web Technology
+                            </h5>
+
+                            <p class="card-text text-muted">
+                                HTML, CSS and JavaScript
+                            </p>
+
+                            <button class="btn btn-info">
+                                Study Now
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= STUDY SCHEDULE SECTION ================= -->
+
+    <section id="schedule" class="py-5">
+
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+
+                <h2 class="fw-bold text-primary">
+                    📅 Study Schedule
+                </h2>
+
+                <p class="text-muted">
+                    Plan your daily study sessions
+                </p>
+
+            </div>
+
+
+            <!-- Schedule Card -->
+            <div class="card shadow-sm border-0">
+
+                <div class="card-body p-4">
+
+                    <div class="table-responsive">
+
+                        <table class="table table-hover align-middle">
+
+                            <!-- Table Header -->
+                            <thead class="table-primary">
+
+                                <tr>
+
+                                    <th>Time</th>
+
+                                    <th>Subject</th>
+
+                                    <th>Topic</th>
+
+                                    <th>Duration</th>
+
+                                    <th>Status</th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <!-- Table Body -->
+                            <tbody>
+
+                                <!-- Row 1 -->
+                                <tr>
+
+                                    <td>
+                                        <strong>09:00 AM</strong>
+                                    </td>
+
+                                    <td>
+                                        🐍 Python
+                                    </td>
+
+                                    <td>
+                                        Functions
+                                    </td>
+
+                                    <td>
+                                        1 Hour
+                                    </td>
+
+                                    <td>
+                                        <span class="badge bg-warning text-dark">
+                                            Pending
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Row 2 -->
+                                <tr>
+
+                                    <td>
+                                        <strong>11:00 AM</strong>
+                                    </td>
+
+                                    <td>
+                                        ☕ Java
+                                    </td>
+
+                                    <td>
+                                        OOP Concepts
+                                    </td>
+
+                                    <td>
+                                        1 Hour
+                                    </td>
+
+                                    <td>
+                                        <span class="badge bg-success">
+                                            Completed
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Row 3 -->
+                                <tr>
+
+                                    <td>
+                                        <strong>02:00 PM</strong>
+                                    </td>
+
+                                    <td>
+                                        🗄️ DBMS
+                                    </td>
+
+                                    <td>
+                                        SQL Queries
+                                    </td>
+
+                                    <td>
+                                        1.5 Hours
+                                    </td>
+
+                                    <td>
+                                        <span class="badge bg-warning text-dark">
+                                            Pending
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+
+                                <!-- Row 4 -->
+                                <tr>
+
+                                    <td>
+                                        <strong>04:00 PM</strong>
+                                    </td>
+
+                                    <td>
+                                        🌐 Web Technology
+                                    </td>
+
+                                    <td>
+                                        Bootstrap
+                                    </td>
+
+                                    <td>
+                                        1 Hour
+                                    </td>
+
+                                    <td>
+                                        <span class="badge bg-info text-dark">
+                                            Upcoming
+                                        </span>
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Add Schedule Button -->
+
+            <div class="text-center mt-4">
+
+                <button class="btn btn-primary">
+                    ➕ Add Study Session
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ================= TASK MANAGER SECTION ================= -->
+
+    <section id="tasks" class="py-5 bg-light">
+
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+
+                <h2 class="fw-bold text-primary">
+                    ✅ My Study Tasks
+                </h2>
+
+                <p class="text-muted">
+                    Add and manage your daily study tasks
+                </p>
+
+            </div>
+
+
+            <!-- Task Card -->
+            <div class="card shadow-sm border-0 mx-auto"
+                 style="max-width: 700px;">
+
+                <div class="card-body p-4">
+
+                    <!-- Add Task Form -->
+                    <div class="input-group mb-4">
+
+                        <input
+                            type="text"
+                            id="taskInput"
+                            class="form-control"
+                            placeholder="Enter your study task..."
+                        >
+
+                        <button
+                            class="btn btn-primary"
+                            onclick="addTask()">
+                            ➕ Add Task
+                        </button>
+
+                    </div>
+
+
+                    <!-- Task List -->
+
+                    <h5 class="mb-3">
+                        Today's Tasks
+                    </h5>
+
+                    <ul
+                        id="taskList"
+                        class="list-group">
+                    </ul>
+
+
+                    <!-- Empty Message -->
+
+                    <p
+                        id="emptyMessage"
+                        class="text-center text-muted mt-3">
+                        No tasks added yet.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ================= STUDY TIMER SECTION ================= -->
+
+    <section id="timer" class="py-5">
+
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+
+                <h2 class="fw-bold text-primary">
+                    ⏱️ Study Timer
+                </h2>
+
+                <p class="text-muted">
+                    Focus on your studies with a simple Pomodoro timer
+                </p>
+
+            </div>
+
+
+            <!-- Timer Card -->
+            <div class="card shadow-sm border-0 mx-auto text-center"
+                 style="max-width: 500px;">
+
+                <div class="card-body p-5">
+
+                    <h5 class="text-muted mb-3">
+                        Focus Session
+                    </h5>
+
+                    <!-- Timer Display -->
+                    <div
+                        id="timerDisplay"
+                        class="display-1 fw-bold text-primary mb-4">
+                        25:00
+                    </div>
+
+
+                    <!-- Timer Buttons -->
+
+                    <button
+                        id="startTimer"
+                        class="btn btn-success btn-lg me-2">
+                        ▶ Start
+                    </button>
+
+                    <button
+                        id="pauseTimer"
+                        class="btn btn-warning btn-lg me-2">
+                        ⏸ Pause
+                    </button>
+
+                    <button
+                        id="resetTimer"
+                        class="btn btn-danger btn-lg">
+                        ↻ Reset
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= PROGRESS SECTION ================= -->
+
+<section id="progress" class="py-5 bg-light">
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold text-primary">
+                📊 My Study Progress
+            </h2>
+
+            <p class="text-muted">
+                Track your learning progress and achievements
+            </p>
+
+        </div>
+
+
+        <!-- Progress Cards -->
+        <div class="row g-4 mb-5">
+
+            <!-- Study Hours -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow-sm text-center h-100">
+
+                    <div class="card-body p-4">
+
+                        <div class="display-5 mb-3">
+                            ⏱️
+                        </div>
+
+                        <h3 class="fw-bold text-primary">
+                            12
+                        </h3>
+
+                        <p class="text-muted mb-0">
+                            Study Hours
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Completed Tasks -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow-sm text-center h-100">
+
+                    <div class="card-body p-4">
+
+                        <div class="display-5 mb-3">
+                            ✅
+                        </div>
+
+                        <h3 class="fw-bold text-success">
+                            18
+                        </h3>
+
+                        <p class="text-muted mb-0">
+                            Completed Tasks
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Subjects -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow-sm text-center h-100">
+
+                    <div class="card-body p-4">
+
+                        <div class="display-5 mb-3">
+                            📚
+                        </div>
+
+                        <h3 class="fw-bold text-warning">
+                            4
+                        </h3>
+
+                        <p class="text-muted mb-0">
+                            Subjects Studied
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Overall Progress -->
+
+        <div class="card border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <h5 class="fw-bold mb-4">
+                    🎯 Overall Study Progress
+                </h5>
+
+
+                <!-- Python -->
+
+                <div class="mb-4">
+
+                    <div class="d-flex justify-content-between mb-2">
+
+                        <span>🐍 Python</span>
+
+                        <span>80%</span>
+
+                    </div>
+
+                    <div class="progress" style="height: 12px;">
+
+                        <div
+                            class="progress-bar bg-primary"
+                            role="progressbar"
+                            style="width: 80%;">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Java -->
+
+                <div class="mb-4">
+
+                    <div class="d-flex justify-content-between mb-2">
+
+                        <span>☕ Java</span>
+
+                        <span>65%</span>
+
+                    </div>
+
+                    <div class="progress" style="height: 12px;">
+
+                        <div
+                            class="progress-bar bg-success"
+                            role="progressbar"
+                            style="width: 65%;">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DBMS -->
+
+                <div class="mb-4">
+
+                    <div class="d-flex justify-content-between mb-2">
+
+                        <span>🗄️ DBMS</span>
+
+                        <span>55%</span>
+
+                    </div>
+
+                    <div class="progress" style="height: 12px;">
+
+                        <div
+                            class="progress-bar bg-warning"
+                            role="progressbar"
+                            style="width: 55%;">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Web Technology -->
+
+                <div>
+
+                    <div class="d-flex justify-content-between mb-2">
+
+                        <span>🌐 Web Technology</span>
+
+                        <span>90%</span>
+
+                    </div>
+
+                    <div class="progress" style="height: 12px;">
+
+                        <div
+                            class="progress-bar bg-info"
+                            role="progressbar"
+                            style="width: 90%;">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer py-4">
+
+    <div class="container text-center">
+
+        <h4 class="fw-bold mb-2">
+            📚 StudySync
+        </h4>
+
+        <p class="mb-2">
+            Smart Planning. Better Learning.
+        </p>
+
+        <p class="small mb-0">
+            © 2026 StudySync | Virtual Study Planner
+        </p>
+
+    </div>
+
+</footer>
+    <!-- ================= BOOTSTRAP JAVASCRIPT ================= -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
